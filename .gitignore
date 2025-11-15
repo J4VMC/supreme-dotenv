@@ -1,0 +1,5 @@
+.DS_STORE
+*~
+**/\#*\#
+.dir-locals.el
+.env*
