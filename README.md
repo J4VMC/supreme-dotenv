@@ -1,7 +1,5 @@
 # supreme-dotenv-mode
 
-[](https://www.gnu.org/licenses/gpl-3.0)
-
 A major mode for editing `.env` files in Emacs.
 
 This package provides `supreme-dotenv-mode`, a dedicated major mode for editing `.env` files, which are commonly used to store environment variables in development projects.
